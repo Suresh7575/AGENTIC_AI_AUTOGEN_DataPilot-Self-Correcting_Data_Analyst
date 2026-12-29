@@ -1,0 +1,17 @@
+# Tested together on Windows 11 with Python 3.12. Keep the three autogen packages on the same version.
+autogen-agentchat==0.7.5
+autogen-core==0.7.5
+autogen-ext[openai]==0.7.5
+openai==3.76.1
+streamlit==1.69.0
+pandas==3.1.2
+matplotlib==3.11.2
+openpyxl==3.1.5
+reportlab==5.2.0
+python-dotenv==1.2.4
+psutil==7.2.2
+
+# Tests
+pytest==9.2.0
+pytest-asyncio==1.5.0
+pytest-xdist==3.9.0

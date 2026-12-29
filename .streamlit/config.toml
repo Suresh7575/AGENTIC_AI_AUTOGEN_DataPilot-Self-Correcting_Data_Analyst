@@ -1,0 +1,66 @@
+[theme]
+font = "Anek Tamil, sans-serif"
+baseFontSize = 16
+baseRadius = "12px"
+buttonRadius = "999px"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+headingFontSizes = ["40px", "30px", "21px", "18px", "16px", "15px"]
+metricValueFontSize = "1.6rem"
+metricValueFontWeight = 600
+paddingTop = "0.5rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#C4185C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FBF3F8"
+textColor = "#2B1457"
+borderColor = "#E9DDEB"
+linkColor = "#A3134C"
+chartCategoricalColors = ["#D6336C", "#0B8F9C", "#D9730D", "#7C5CE6"]
+
+[theme.dark]
+primaryColor = "#D42A6C"
+backgroundColor = "#1D1036"
+secondaryBackgroundColor = "#2B1A4C"
+textColor = "#F7EFFB"
+borderColor = "#4A3570"
+linkColor = "#FF9CC2"
+chartCategoricalColors = ["#D6336C", "#0B8F9C", "#D9730D", "#7C5CE6"]
+
+# Anek Tamil by Ek Type (SIL Open Font License), served from static/fonts. It draws Tamil and Latin as one family.
+[[theme.fontFaces]]
+family = "Anek Tamil"
+url = "app/static/fonts/anek-400-tamil.woff2"
+weight = 400
+unicodeRange = "U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC"
+
+[[theme.fontFaces]]
+family = "Anek Tamil"
+url = "app/static/fonts/anek-400-latin.woff2"
+weight = 400
+unicodeRange = "U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212"
+
+[[theme.fontFaces]]
+family = "Anek Tamil"
+url = "app/static/fonts/anek-600-tamil.woff2"
+weight = 600
+unicodeRange = "U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC"
+
+[[theme.fontFaces]]
+family = "Anek Tamil"
+url = "app/static/fonts/anek-600-latin.woff2"
+weight = 600
+unicodeRange = "U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212"
+
+[server]
+# Only this computer can open the app, because it runs generated code.
+address = "localhost"
+maxUploadSize = 50
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"  # keeps Settings (light or dark theme), hides developer options

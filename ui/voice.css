@@ -1,0 +1,21 @@
+.wrap { position: relative; font-family: var(--st-font); }
+.row { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+button {
+  display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+  min-width: 2.75rem; height: 2.75rem; padding: 0 .7rem; cursor: pointer;
+  font: 600 .95rem var(--st-font); color: var(--st-primary-color);
+  background: var(--st-background-color); border: 1px solid var(--st-border-color); border-radius: 999px;
+}
+.row button { height: 2.25rem; padding: 0 .9rem 0 .7rem; }
+button:hover:not(:disabled) { border-color: var(--st-primary-color); }
+button:focus-visible { outline: 3px solid color-mix(in srgb, var(--st-primary-color) 45%, transparent); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button.on { color: #fff; background: #C2264B; border-color: #C2264B; }
+svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+p { margin: 0; font-size: .9rem; line-height: 1.4; color: var(--st-text-color); }
+/* The microphone sits beside the chat box, so its message floats above it. */
+.wrap:not(.row) p {
+  position: absolute; bottom: calc(100% + .6rem); left: 0; z-index: 10; width: max-content; max-width: min(21rem, 80vw);
+  padding: .6rem .85rem; background: var(--st-background-color); border: 1px solid var(--st-border-color);
+  border-radius: .75rem; box-shadow: 0 6px 20px rgb(43 20 87 / .16);
+}

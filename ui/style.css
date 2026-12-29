@@ -1,0 +1,151 @@
+/* A shop front at sunset: one gradient, marigold to magenta to violet, runs through the whole page. Four step colours run through the whole page:
+   1 marigold (file), 2 teal (numbers), 3 magenta (ask), 4 violet (approve).
+   Text on tints uses the theme colour, so light and dark mode both work. */
+:root {
+  --dp-ink: #2B1457; --dp-gold: #FFC021; --dp-teal: #0B8F9C; --dp-pink: #C4185C; --dp-violet: #6D48D7;
+  --g1: linear-gradient(120deg, #FFC021, #FF9A3D); --g2: linear-gradient(120deg, #08707A, #1F5FA8);
+  --g3: linear-gradient(120deg, #C4185C, #9A2BB5); --g4: linear-gradient(120deg, #6D48D7, #4338CA);
+  --panel: light-dark(#fff, #2B1A4C);
+  --dp-line: color-mix(in srgb, currentColor 16%, transparent);
+  --dp-quiet: color-mix(in srgb, currentColor 76%, transparent);
+}
+
+/* Page: a soft wash of the same sunset, over the light or dark theme colour */
+[data-testid="stApp"] {
+  background-image: linear-gradient(155deg, color-mix(in srgb, #FFC021 24%, transparent), color-mix(in srgb, #F0508A 17%, transparent) 45%, color-mix(in srgb, #7C5CE6 26%, transparent));
+}
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stBottom"] > div { background: light-dark(#F2E1F1, #2C1A4C); }
+[data-testid="stCaptionContainer"] { opacity: 1; color: inherit; }
+[data-testid="stBaseButton-primary"] { border: 0; background: var(--g3); }
+[data-testid="stBaseButton-primary"]:hover:not(:disabled) { background: linear-gradient(120deg, #A3134C, #7F1F99); }
+
+/* Header */
+.dp-brand { display: flex; align-items: center; gap: .8rem; }
+.dp-brand img { flex: none; }
+.dp-brand strong { display: block; font: 600 1.7rem/1.1 "Anek Tamil", sans-serif; }
+.dp-brand span { display: block; font-size: .95rem; line-height: 1.35; color: var(--dp-quiet); }
+
+/* Banner: marigold wall under a striped awning */
+.dp-hero {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: 2.5rem;
+  padding: 5.25rem 3rem 2.75rem; border-radius: 10px 10px 28px 28px; overflow: hidden; color: var(--dp-ink);
+  background: linear-gradient(112deg, #FFC021 8%, #FF9A3D 42%, #F0508A 74%, #8B4DE8);
+}
+.dp-awning {
+  position: absolute; inset: 0 0 auto; height: 52px;
+  background: repeating-linear-gradient(90deg, #E0246A 0 48px, #fff 48px 96px);
+  mask: linear-gradient(#000 0 0) top / 100% 28px no-repeat, radial-gradient(circle 24px at 24px 28px, #000 97%, #0000) 0 0 / 48px 100% repeat-x;
+}
+.dp-hero h1 { margin: 0 0 .9rem; padding: 0; font: 600 clamp(2.3rem, 5vw, 4rem)/1.04 "Anek Tamil", sans-serif; letter-spacing: -.02em; color: var(--dp-ink); text-wrap: balance; }
+.dp-hero.ta h1 { font-size: clamp(1.9rem, 3.8vw, 3.1rem); line-height: 1.15; letter-spacing: 0; }
+.dp-pitch p { margin: 0; max-width: 32rem; font-size: 1.17rem; line-height: 1.55; }
+.dp-demo { margin: 0; }
+.dp-demo p { margin: 0; }
+.dp-demo-q { width: fit-content; max-width: 90%; margin-left: auto !important; padding: .7rem 1.1rem; border-radius: 20px 20px 4px 20px; color: #fff; background: var(--dp-ink); font-size: 1.08rem; }
+.dp-demo-a { margin: .75rem 0 0; padding: 1.1rem 1.25rem 1.2rem; border-radius: 4px 20px 20px 20px; background: #fff; }
+.dp-demo-a strong { display: block; margin-bottom: .7rem; font-size: 1.4rem; line-height: 1.25; }
+.dp-bar { display: grid; grid-template-columns: 6.2rem 1fr; align-items: center; margin-top: .4rem; font-size: .95rem; }
+.dp-bar i { box-sizing: border-box; padding: .28rem .7rem; border-radius: 0 8px 8px 0; font-style: normal; font-weight: 600; color: #fff; background: var(--g2); transform-origin: left; animation: dp-grow .9s ease-out both; }
+.dp-bar.low i { background: var(--g3); animation-delay: .25s; }
+.dp-demo small { display: block; margin-top: .8rem; font-size: .9rem; }
+@keyframes dp-grow { from { transform: scaleX(0); } }
+
+/* Guide */
+.dp-guide { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; margin: .25rem 0 !important; padding: 0 !important; list-style: none; }
+.dp-guide li { margin: 0; --c: var(--dp-gold); --g: var(--g1); --on: var(--dp-ink); }
+.dp-guide .s2 { --c: #08707A; --g: var(--g2); --on: #fff; } .dp-guide .s3 { --c: var(--dp-pink); --g: var(--g3); --on: #fff; } .dp-guide .s4 { --c: var(--dp-violet); --g: var(--g4); --on: #fff; }
+.dp-guide li > * { display: flex; align-items: center; gap: .8rem; height: 100%; box-sizing: border-box; padding: .8rem .9rem; border-radius: 14px; color: inherit; text-decoration: none; background: color-mix(in srgb, var(--c) 13%, var(--panel)); }
+.dp-guide b { flex: none; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; font: 600 1.25rem/1 "Anek Tamil", sans-serif; color: var(--on); background: var(--g); }
+.dp-guide span { min-width: 0; overflow-wrap: anywhere; }
+.dp-guide strong { display: block; font-weight: 600; font-size: 1.04rem; line-height: 1.25; }
+.dp-guide small { display: block; margin-top: .1rem; font-size: .9rem; line-height: 1.3; }
+.dp-guide .now > * { color: var(--on); background: var(--g); }
+.dp-guide .now b { color: var(--dp-ink); background: #fff; }
+.dp-guide a:hover strong { text-decoration: underline; }
+.dp-guide a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+/* Section headings carry the number and colour of their step */
+.st-key-step_2 h2::before, .st-key-step_3 h2::before, .st-key-step_4 h3::before {
+  display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; margin-right: .45em; border-radius: 50%; font-size: .8em; line-height: 1; color: #fff; vertical-align: .08em;
+}
+.st-key-step_2 h2::before { content: "2"; background: var(--g2); }
+.st-key-step_3 h2::before { content: "3"; background: var(--g3); }
+.st-key-step_4 h3::before { content: "4"; background: var(--g4); }
+
+/* Upload */
+.st-key-upload { padding: 1.5rem; border: 2px dashed #E3A100; border-radius: 20px; background: var(--panel); }
+.st-key-upload [data-testid="stFileUploaderDropzone"] { background: transparent; border-color: var(--dp-line); }
+.dp-file { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .9rem; }
+.dp-file strong { font-size: 1.08rem; overflow-wrap: anywhere; }
+.dp-file span { color: var(--dp-quiet); }
+
+/* Numbers */
+[class*="st-key-tile_"] { height: 100%; padding: 1.1rem 1.25rem; border-radius: 16px; background: var(--g); }
+[class*="st-key-tile_"] * { color: #fff !important; }
+[class*="st-key-tile_"] [data-testid="stMetricDelta"] { padding: 0; background: none; }
+.st-key-tile_total, .st-key-tile_records { --g: var(--g3); } .st-key-tile_category { --g: linear-gradient(120deg, #B93A08, #C4185C); }
+.st-key-tile_region { --g: var(--g4); } .st-key-tile_month { --g: var(--g2); }
+
+/* Panels stay plain so text and charts are easy to read on the coloured page */
+.st-key-charts [data-testid="stCard"], [class*="st-key-reply_"], [data-testid="stExpander"] details { background: var(--panel); }
+[class*="st-key-reply_"] [data-testid="stExpander"] details { background: none; }
+
+/* Suggested questions */
+.st-key-suggestions button { border-color: color-mix(in srgb, #E0246A 45%, transparent); background: var(--panel); }
+.st-key-suggestions button:hover:not(:disabled) { border-color: #E0246A; background: color-mix(in srgb, #E0246A 14%, var(--panel)); }
+
+/* Conversation */
+[class*="st-key-asked_"] { align-items: flex-end; }
+.dp-asked {
+  max-width: min(42rem, 88%); width: fit-content; margin-left: auto; padding: .7rem 1.1rem; border-radius: 20px 20px 4px 20px;
+  color: #fff; background: var(--g3); font-size: 1.04rem; line-height: 1.5;
+  overflow-wrap: anywhere; white-space: pre-line;
+}
+.dp-understood { max-width: 88%; margin: .35rem 0 0 auto; width: fit-content; font-size: .92rem; color: var(--dp-quiet); }
+[class*="st-key-reply_"] {
+  padding: 1.35rem 1.5rem; border: 1px solid var(--dp-line); border-radius: 4px 20px 20px 20px;
+}
+[class*="st-key-headline_"] p { font-size: 1.22rem; line-height: 1.55; }
+[class*="st-key-reply_"] img { border-radius: 12px; }
+
+/* Progress: a route with one stop per stage. A real correction adds the loop back. */
+.dp-track { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 0 !important; padding: 1.7rem 0 .2rem !important; list-style: none; }
+.dp-track li { position: relative; margin: 0; padding: 1.9rem .35rem 0; text-align: center; font-size: .9rem; line-height: 1.3; }
+.dp-track li::before {  /* line from the previous stop */
+  content: ""; position: absolute; top: .62rem; right: 50%; width: 100%; height: 3px; background: var(--dp-line);
+}
+.dp-track li:first-child::before { display: none; }
+.dp-track li.done::before, .dp-track li.skipped::before { background: #08707A; }
+.dp-track i {
+  position: absolute; top: 0; left: 50%; width: 1.4rem; height: 1.4rem; margin-left: -.7rem; border-radius: 50%; box-sizing: border-box;
+  display: grid; place-items: center; font: 600 .8rem/1 "Anek Tamil", sans-serif; color: #fff;
+  background: #7D6E92;
+}
+.dp-track .done i { background: #08707A; }
+.dp-track .active i { background: var(--dp-pink); animation: dp-pulse 1.5s ease-in-out infinite; }
+.dp-track .problem i { background: #C2410C; }
+.dp-track strong { display: block; font-weight: 600; }
+.dp-track small { display: block; font-size: .84rem; color: var(--dp-quiet); }
+.dp-track .loop::after {
+  content: ""; position: absolute; top: -1.35rem; right: 50%; width: 200%; height: 1.35rem; box-sizing: border-box;
+  border: 3px solid #E3A100; border-bottom: 0; border-radius: 1.35rem 1.35rem 0 0;
+}
+@keyframes dp-pulse { 50% { transform: scale(1.18); } }
+
+/* Phones: one stage per line, panel and steps stacked */
+@media (max-width: 720px) {
+  .dp-hero { background: linear-gradient(170deg, #FFC021 25%, #FF9A3D 55%, #F0508A 82%, #8B4DE8); grid-template-columns: 1fr; gap: 1.5rem; padding: 4.5rem 1.25rem 1.5rem; }
+  .dp-guide { grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .dp-guide.ta { grid-template-columns: 1fr; }  /* long Tamil words need the full width */
+  .dp-guide li > * { padding: .65rem; gap: .55rem; }
+  .dp-guide b { width: 1.9rem; height: 1.9rem; font-size: 1.05rem; }
+  .st-key-upload { padding: 1rem; }
+  [class*="st-key-reply_"] { padding: 1rem; }
+  .dp-track { grid-template-columns: 1fr; padding-top: .3rem !important; }
+  .dp-track li { padding: 0 0 1rem 2.4rem; text-align: left; }
+  .dp-track li::before { top: auto; bottom: calc(100% - .4rem); left: .62rem; right: auto; width: 3px; height: 100%; }
+  .dp-track i { left: .7rem; }
+  .dp-track .loop::after { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .dp-track i, .dp-bar i { animation: none !important; } }

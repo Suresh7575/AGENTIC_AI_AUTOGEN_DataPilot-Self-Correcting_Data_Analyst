@@ -1,0 +1,901 @@
+Invoice Date,Branch,Product Line,Item Name,Qty Sold,Price Each,Disc %
+01/04/2024,Station,Bakery,Bagel,8,$2.75,0%
+01/04/2024,Harbour,Bakery,Croissant,3,$3.25,20%
+01/04/2024,Harbour,Bakery,Croissant,2,$3.25,0%
+02/04/2024,Old Town,Bakery,Bagel,5,$2.75,10%
+02/04/2024,Harbour,Cold drinks,Iced Tea,6,$3.50,0%
+02/04/2024,Station,Bakery,Croissant,8,$3.25,20%
+02/04/2024,Harbour,Bakery,Bagel,6,$2.75,0%
+02/04/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,0%
+02/04/2024,Old Town,Hot drinks,Latte,8,$4.50,0%
+02/04/2024,Harbour,Cold drinks,Cold Brew,6,$5.00,0%
+unknown,Harbour,Cold drinks,Cold Brew,5,$5.00,10%
+03/04/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+04/04/2024,Old Town,Bakery,Bagel,2,$2.75,0%
+04/04/2024,Station,Hot drinks,Latte,1,$4.50,0%
+04/04/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,10%
+04/04/2024,Station,Bakery,Bagel,8,$2.75,0%
+04/04/2024,Harbour,Hot drinks,Latte,3,$4.50,0%
+04/04/2024,Old Town,Bakery,Croissant,1,$3.25,10%
+04/04/2024,Harbour,Hot drinks,Latte,2,$4.50,0%
+04/04/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,10%
+05/04/2024,Station,Bakery,Bagel,n/a (spilled),$2.75,20%
+05/04/2024,Old Town,Cold drinks,Cold Brew,6,$5.00,0%
+05/04/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,0%
+05/04/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,10%
+05/04/2024,Station,Bakery,Croissant,8,$3.25,10%
+05/04/2024,Station,Cold drinks,Cold Brew,7,$5.00,10%
+05/04/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+06/04/2024,Station,Cold drinks,Iced Tea,4,$3.50,0%
+06/04/2024,Station,Cold drinks,Iced Tea,6,$3.50,10%
+06/04/2024,Old Town,Cold drinks,Iced Tea,2,$3.50,0%
+06/04/2024,,Cold drinks,Iced Tea,6,$3.50,0%
+06/04/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+06/04/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,0%
+06/04/2024,Old Town,Bakery,Bagel,7,$2.75,0%
+06/04/2024,Station,Bakery,Bagel,3,$2.75,10%
+06/04/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+07/04/2024,Harbour,Bakery,Croissant,7,$3.25,10%
+07/04/2024,Harbour,Bakery,Croissant,2,$3.25,0%
+07/04/2024,Old Town,Cold drinks,Cold Brew,8,$5.00,0%
+07/04/2024,Harbour,Bakery,Bagel,7,$2.75,0%
+07/04/2024,Station,Cold drinks,Iced Tea,8,$3.50,10%
+08/04/2024,Harbour,Cold drinks,Cold Brew,4,$5.00,0%
+08/04/2024,Old Town,Bakery,Bagel,8,$2.75,0%
+08/04/2024,Old Town,Hot drinks,Latte,3,$4.50,20%
+08/04/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+08/04/2024,Harbour,Bakery,Croissant,5,$3.25,0%
+08/04/2024,Harbour,Hot drinks,Latte,3,$4.50,10%
+09/04/2024,Old Town,Hot drinks,Latte,1,$4.50,0%
+09/04/2024,Harbour,Cold drinks,Iced Tea,6,$3.50,20%
+09/04/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+09/04/2024,Old Town,Hot drinks,Latte,7,$4.50,20%
+09/04/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,0%
+09/04/2024,Station,Bakery,Bagel,2,$2.75,10%
+09/04/2024,Station,Cold drinks,Iced Tea,6,$3.50,0%
+09/04/2024,Station,Bakery,Bagel,6,$2.75,0%
+09/04/2024,Station,Bakery,Bagel,5,$2.75,0%
+09/04/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+09/04/2024,Harbour,Bakery,Croissant,7,$3.25,0%
+09/04/2024,Station,Cold drinks,Iced Tea,8,$3.50,0%
+09/04/2024,Old Town,Cold drinks,Iced Tea,8,$3.50,10%
+10/04/2024,Old Town,Cold drinks,Cold Brew,8,$5.00,0%
+10/04/2024,Old Town,Cold drinks,Iced Tea,3,$3.50,0%
+10/04/2024,Station,Cold drinks,Cold Brew,7,$5.00,0%
+10/04/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+10/04/2024,Old Town,Bakery,Bagel,7,$2.75,20%
+10/04/2024,Old Town,Hot drinks,Latte,8,$4.50,0%
+10/04/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+10/04/2024,Harbour,Hot drinks,Latte,5,$4.50,10%
+10/04/2024,Harbour,Bakery,Bagel,1,$2.75,10%
+10/04/2024,Old Town,Bakery,Croissant,1,$3.25,0%
+11/04/2024,Harbour,Bakery,Bagel,2,$2.75,0%
+11/04/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+11/04/2024,Station,Bakery,Croissant,4,$3.25,0%
+11/04/2024,Old Town,Cold drinks,Cold Brew,8,$5.00,0%
+12/04/2024,Old Town,Cold drinks,Iced Tea,6,$3.50,20%
+12/04/2024,Station,Hot drinks,Latte,5,$4.50,0%
+12/04/2024,Harbour,Bakery,Croissant,6,$3.25,0%
+12/04/2024,Old Town,Bakery,Bagel,1,$2.75,0%
+13/04/2024,Harbour,Bakery,Croissant,6,$3.25,10%
+13/04/2024,Harbour,Hot drinks,Latte,5,$4.50,0%
+13/04/2024,Station,Cold drinks,Iced Tea,1,$3.50,0%
+13/04/2024,Harbour,Cold drinks,Cold Brew,5,$5.00,20%
+13/04/2024,Station,Bakery,Bagel,6,$2.75,20%
+13/04/2024,Station,Bakery,Bagel,4,$2.75,20%
+13/04/2024,Old Town,Hot drinks,Latte,8,$4.50,10%
+14/04/2024,Station,Cold drinks,Iced Tea,8,$3.50,0%
+14/04/2024,Harbour,Bakery,Bagel,3,$2.75,0%
+14/04/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+14/04/2024,Old Town,Bakery,Croissant,2,$3.25,0%
+15/04/2024,Harbour,Bakery,Croissant,1,$3.25,0%
+15/04/2024,Harbour,Hot drinks,Latte,6,$4.50,0%
+15/04/2024,Harbour,Bakery,Croissant,2,$3.25,0%
+15/04/2024,Station,Cold drinks,Iced Tea,3,$3.50,10%
+16/04/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+16/04/2024,Harbour,Cold drinks,Cold Brew,6,$5.00,0%
+16/04/2024,Station,Cold drinks,Iced Tea,7,$3.50,10%
+16/04/2024,Harbour,Bakery,Croissant,8,$3.25,10%
+16/04/2024,Station,Cold drinks,Iced Tea,5,$3.50,0%
+16/04/2024,Station,Bakery,Croissant,8,$3.25,10%
+16/04/2024,Old Town,Bakery,Bagel,6,$2.75,0%
+17/04/2024,Harbour,Bakery,Croissant,7,$3.25,20%
+17/04/2024,Harbour,Cold drinks,Cold Brew,5,$5.00,10%
+17/04/2024,Harbour,Bakery,Croissant,1,$3.25,0%
+17/04/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,0%
+17/04/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+17/04/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+17/04/2024,Station,Bakery,Croissant,4,$3.25,0%
+17/04/2024,Old Town,Cold drinks,Cold Brew,1,$5.00,10%
+18/04/2024,Station,Cold drinks,Iced Tea,4,$3.50,0%
+18/04/2024,Old Town,Cold drinks,Cold Brew,6,$5.00,0%
+18/04/2024,Harbour,Cold drinks,Cold Brew,8,$5.00,10%
+18/04/2024,Old Town,Hot drinks,Latte,2,$4.50,0%
+18/04/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+18/04/2024,Harbour,Bakery,Bagel,4,$2.75,20%
+18/04/2024,Station,Cold drinks,Iced Tea,4,$3.50,10%
+18/04/2024,Harbour,Cold drinks,Cold Brew,8,$5.00,0%
+18/04/2024,Harbour,Cold drinks,Iced Tea,4,$3.50,0%
+18/04/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+18/04/2024,Old Town,Cold drinks,Cold Brew,3,$5.00,20%
+19/04/2024,Old Town,Cold drinks,Iced Tea,1,$3.50,10%
+19/04/2024,Harbour,Cold drinks,Iced Tea,4,$3.50,0%
+19/04/2024,Old Town,Bakery,Croissant,4,$3.25,10%
+19/04/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,0%
+19/04/2024,Station,Bakery,Croissant,6,$3.25,10%
+19/04/2024,Old Town,Cold drinks,Iced Tea,3,$3.50,0%
+20/04/2024,Old Town,Bakery,Croissant,1,$3.25,0%
+20/04/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+20/04/2024,Old Town,Hot drinks,Latte,3,$4.50,0%
+20/04/2024,Station,Cold drinks,Iced Tea,6,$3.50,10%
+20/04/2024,Station,Cold drinks,Iced Tea,1,$3.50,10%
+20/04/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,0%
+20/04/2024,Old Town,Cold drinks,Cold Brew,5,$5.00,10%
+20/04/2024,Harbour,Hot drinks,Latte,6,$4.50,0%
+20/04/2024,Harbour,Cold drinks,Iced Tea,4,$3.50,0%
+20/04/2024,Harbour,Bakery,Bagel,8,$2.75,10%
+20/04/2024,Harbour,Hot drinks,Latte,5,$4.50,20%
+20/04/2024,Station,Cold drinks,Iced Tea,8,$3.50,0%
+21/04/2024,Old Town,Bakery,Bagel,3,$2.75,10%
+21/04/2024,Station,Bakery,Bagel,7,$2.75,20%
+21/04/2024,Old Town,Cold drinks,Cold Brew,6,$5.00,20%
+21/04/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+21/04/2024,Harbour,Bakery,Croissant,2,$3.25,0%
+21/04/2024,Harbour,Hot drinks,Latte,5,$4.50,0%
+21/04/2024,Harbour,Cold drinks,Cold Brew,8,$5.00,0%
+21/04/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,0%
+22/04/2024,Station,Bakery,Bagel,8,$2.75,0%
+22/04/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+22/04/2024,Harbour,Bakery,Croissant,4,$3.25,10%
+22/04/2024,Old Town,Cold drinks,Iced Tea,6,$3.50,0%
+22/04/2024,Old Town,Hot drinks,Latte,4,$4.50,10%
+23/04/2024,Old Town,Bakery,Bagel,6,$2.75,0%
+23/04/2024,Old Town,Bakery,Bagel,7,$2.75,0%
+23/04/2024,Harbour,Cold drinks,Iced Tea,6,$3.50,0%
+23/04/2024,Harbour,Bakery,Bagel,3,$2.75,20%
+23/04/2024,Harbour,Bakery,Croissant,5,$3.25,0%
+23/04/2024,Harbour,Bakery,Bagel,7,$2.75,0%
+23/04/2024,Station,Bakery,Bagel,5,$2.75,0%
+23/04/2024,Station,Cold drinks,Iced Tea,3,$3.50,20%
+23/04/2024,Old Town,Cold drinks,Cold Brew,7,$5.00,10%
+23/04/2024,Harbour,Hot drinks,Latte,6,$4.50,10%
+23/04/2024,Harbour,Cold drinks,Iced Tea,6,$3.50,0%
+23/04/2024,Station,Hot drinks,Latte,3,$4.50,0%
+24/04/2024,Station,Bakery,Croissant,5,$3.25,10%
+24/04/2024,Old Town,Bakery,Bagel,5,$2.75,10%
+24/04/2024,Harbour,Cold drinks,Cold Brew,2,$5.00,10%
+24/04/2024,Harbour,Cold drinks,Iced Tea,8,$3.50,0%
+24/04/2024,Old Town,Hot drinks,Latte,5,$4.50,0%
+24/04/2024,Station,Hot drinks,Latte,1,$4.50,0%
+24/04/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,10%
+24/04/2024,Harbour,Bakery,Bagel,7,$2.75,20%
+25/04/2024,Harbour,Bakery,Bagel,6,$2.75,0%
+25/04/2024,Harbour,Bakery,Croissant,5,$3.25,10%
+25/04/2024,Station,Cold drinks,Iced Tea,4,$3.50,0%
+25/04/2024,Old Town,Cold drinks,Iced Tea,4,$3.50,0%
+25/04/2024,Station,Hot drinks,Latte,8,$4.50,0%
+25/04/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+25/04/2024,Harbour,Bakery,Bagel,7,$2.75,0%
+25/04/2024,Station,Cold drinks,Iced Tea,1,$3.50,0%
+25/04/2024,Old Town,Cold drinks,Cold Brew,5,$5.00,0%
+25/04/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+25/04/2024,Harbour,Bakery,Croissant,4,$3.25,0%
+26/04/2024,Old Town,Hot drinks,Latte,5,$4.50,10%
+26/04/2024,Old Town,Bakery,Bagel,1,$2.75,0%
+26/04/2024,Old Town,Bakery,Bagel,1,$2.75,0%
+26/04/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+26/04/2024,Station,Cold drinks,Iced Tea,6,$3.50,0%
+27/04/2024,Old Town,Bakery,Croissant,1,$3.25,0%
+27/04/2024,Old Town,Cold drinks,Iced Tea,8,$3.50,0%
+27/04/2024,Old Town,Cold drinks,Iced Tea,4,$3.50,0%
+27/04/2024,Harbour,Cold drinks,Cold Brew,8,$5.00,10%
+27/04/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,10%
+27/04/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+27/04/2024,Harbour,Hot drinks,Latte,6,$4.50,10%
+27/04/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+27/04/2024,Harbour,Bakery,Croissant,7,$3.25,0%
+27/04/2024,Harbour,Cold drinks,Cold Brew,2,$5.00,0%
+27/04/2024,Harbour,Bakery,Bagel,2,$2.75,0%
+28/04/2024,Station,Hot drinks,Latte,8,$4.50,0%
+28/04/2024,Harbour,Bakery,Bagel,4,$2.75,10%
+28/04/2024,Harbour,Hot drinks,Latte,2,$4.50,10%
+28/04/2024,Station,Cold drinks,Iced Tea,6,$3.50,0%
+28/04/2024,Old Town,Bakery,Bagel,7,$2.75,10%
+28/04/2024,Harbour,Hot drinks,Latte,3,$4.50,0%
+28/04/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+29/04/2024,Old Town,Bakery,Croissant,1,$3.25,10%
+29/04/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+29/04/2024,Station,Hot drinks,Latte,4,$4.50,20%
+29/04/2024,Station,Cold drinks,Iced Tea,5,$3.50,10%
+29/04/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,10%
+29/04/2024,Harbour,Bakery,Bagel,2,$2.75,0%
+30/04/2024,Station,Bakery,Croissant,1,$3.25,0%
+30/04/2024,Harbour,Cold drinks,Cold Brew,5,$5.00,0%
+30/04/2024,Old Town,Hot drinks,Latte,8,$4.50,10%
+30/04/2024,Station,Cold drinks,Iced Tea,3,$3.50,10%
+01/05/2024,Station,Cold drinks,Cold Brew,5,$5.00,0%
+01/05/2024,Station,Bakery,Croissant,2,$3.25,10%
+01/05/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+01/05/2024,Station,Cold drinks,Cold Brew,2,$5.00,0%
+01/05/2024,Old Town,Bakery,Bagel,1,$2.75,20%
+01/05/2024,Harbour,Cold drinks,Iced Tea,7,$3.50,0%
+01/05/2024,Old Town,Cold drinks,Iced Tea,8,$3.50,0%
+01/05/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+01/05/2024,Station,Bakery,Croissant,6,$3.25,10%
+02/05/2024,Station,Bakery,Bagel,2,$2.75,0%
+02/05/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+02/05/2024,Harbour,Hot drinks,Latte,1,$4.50,0%
+02/05/2024,Harbour,Cold drinks,Iced Tea,3,$3.50,0%
+02/05/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+02/05/2024,Station,Cold drinks,Cold Brew,6,$5.00,10%
+02/05/2024,Station,Hot drinks,Latte,2,$4.50,0%
+02/05/2024,Station,Cold drinks,Iced Tea,8,$3.50,10%
+02/05/2024,Old Town,Bakery,Croissant,2,$3.25,0%
+03/05/2024,Old Town,Bakery,Croissant,7,$3.25,0%
+03/05/2024,Harbour,Bakery,Bagel,5,$2.75,10%
+03/05/2024,Harbour,Bakery,Croissant,3,$3.25,20%
+03/05/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+03/05/2024,Station,Bakery,Bagel,1,$2.75,20%
+03/05/2024,Harbour,Cold drinks,Iced Tea,4,$3.50,10%
+03/05/2024,Harbour,Bakery,Bagel,6,$2.75,0%
+03/05/2024,Harbour,Bakery,Bagel,2,$2.75,0%
+03/05/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+04/05/2024,Old Town,Hot drinks,Latte,6,$4.50,0%
+04/05/2024,Harbour,Bakery,Bagel,3,$2.75,0%
+04/05/2024,Harbour,Bakery,Croissant,3,$3.25,0%
+04/05/2024,Station,Cold drinks,Iced Tea,7,$3.50,0%
+04/05/2024,Station,Bakery,Croissant,4,$3.25,0%
+04/05/2024,Old Town,Bakery,Bagel,8,$2.75,0%
+04/05/2024,Old Town,Cold drinks,Iced Tea,4,$3.50,0%
+04/05/2024,Harbour,Hot drinks,Latte,6,$4.50,0%
+04/05/2024,Station,Bakery,Croissant,8,$3.25,10%
+05/05/2024,Station,Cold drinks,Cold Brew,8,$5.00,0%
+05/05/2024,Old Town,Cold drinks,Cold Brew,2,$5.00,0%
+05/05/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+05/05/2024,Harbour,Hot drinks,Latte,6,$4.50,0%
+05/05/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+05/05/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,10%
+05/05/2024,Harbour,Hot drinks,Latte,5,$4.50,20%
+05/05/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+05/05/2024,Harbour,Cold drinks,Cold Brew,4,$5.00,0%
+06/05/2024,Harbour,Cold drinks,Cold Brew,4,$5.00,20%
+06/05/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,10%
+06/05/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+06/05/2024,Harbour,Bakery,Bagel,3,$2.75,10%
+06/05/2024,Old Town,Cold drinks,Iced Tea,8,$3.50,0%
+06/05/2024,Old Town,Bakery,Bagel,5,$2.75,20%
+06/05/2024,Harbour,Cold drinks,Cold Brew,6,$5.00,0%
+06/05/2024,Station,Hot drinks,Latte,7,$4.50,0%
+07/05/2024,Old Town,Cold drinks,Cold Brew,1,$5.00,0%
+07/05/2024,Old Town,Hot drinks,Latte,7,$4.50,0%
+07/05/2024,Old Town,Bakery,Bagel,2,$2.75,10%
+07/05/2024,Station,Cold drinks,Cold Brew,1,$5.00,0%
+08/05/2024,Station,Cold drinks,Iced Tea,8,$3.50,10%
+08/05/2024,Station,Cold drinks,Cold Brew,3,$5.00,10%
+08/05/2024,Old Town,Bakery,Bagel,1,$2.75,0%
+08/05/2024,Old Town,Hot drinks,Latte,6,$4.50,20%
+08/05/2024,Harbour,Cold drinks,Iced Tea,3,$3.50,0%
+08/05/2024,Old Town,Bakery,Bagel,4,$2.75,10%
+08/05/2024,Harbour,Cold drinks,Iced Tea,8,$3.50,0%
+08/05/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+08/05/2024,Harbour,Bakery,Bagel,1,$2.75,10%
+08/05/2024,Harbour,Bakery,Croissant,6,$3.25,20%
+09/05/2024,Harbour,Bakery,Croissant,2,$3.25,0%
+09/05/2024,Old Town,Cold drinks,Iced Tea,3,$3.50,20%
+09/05/2024,Old Town,Cold drinks,Iced Tea,2,$3.50,0%
+09/05/2024,Station,Bakery,Bagel,8,$2.75,10%
+09/05/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,10%
+09/05/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+09/05/2024,Station,Bakery,Bagel,4,$2.75,0%
+09/05/2024,Harbour,Cold drinks,Cold Brew,5,$5.00,10%
+10/05/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+10/05/2024,Harbour,Bakery,Croissant,1,$3.25,0%
+10/05/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+10/05/2024,Harbour,Hot drinks,Latte,5,$4.50,0%
+10/05/2024,Old Town,Hot drinks,Latte,1,$4.50,0%
+10/05/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,0%
+11/05/2024,Old Town,Cold drinks,Iced Tea,7,$3.50,0%
+11/05/2024,Old Town,Hot drinks,Latte,5,$4.50,10%
+11/05/2024,Old Town,Cold drinks,Iced Tea,7,$3.50,0%
+11/05/2024,Harbour,Cold drinks,Iced Tea,4,$3.50,0%
+11/05/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+11/05/2024,Old Town,Bakery,Croissant,4,$3.25,0%
+11/05/2024,Old Town,Cold drinks,Cold Brew,2,$5.00,0%
+11/05/2024,Harbour,Bakery,Croissant,2,$3.25,10%
+11/05/2024,Station,Bakery,Bagel,5,$2.75,10%
+11/05/2024,Old Town,Bakery,Croissant,1,$3.25,20%
+11/05/2024,Harbour,Bakery,Croissant,6,$3.25,10%
+11/05/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+12/05/2024,Old Town,Bakery,Croissant,4,$3.25,0%
+12/05/2024,Old Town,Hot drinks,Latte,8,$4.50,20%
+12/05/2024,Harbour,Bakery,Croissant,7,$3.25,0%
+12/05/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+12/05/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+13/05/2024,Station,Cold drinks,Cold Brew,7,$5.00,10%
+13/05/2024,Harbour,Cold drinks,Cold Brew,5,$5.00,0%
+13/05/2024,Harbour,Bakery,Croissant,6,$3.25,0%
+13/05/2024,Old Town,Cold drinks,Cold Brew,1,$5.00,0%
+13/05/2024,Harbour,Bakery,Croissant,6,$3.25,10%
+14/05/2024,Harbour,Cold drinks,Cold Brew,5,$5.00,0%
+14/05/2024,Station,Hot drinks,Latte,2,$4.50,0%
+14/05/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+14/05/2024,Old Town,Cold drinks,Iced Tea,5,$3.50,0%
+14/05/2024,Harbour,Cold drinks,Cold Brew,6,$5.00,10%
+14/05/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,10%
+14/05/2024,Station,Bakery,Bagel,3,$2.75,10%
+15/05/2024,Station,Bakery,Bagel,7,$2.75,20%
+15/05/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+15/05/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+16/05/2024,Harbour,Hot drinks,Latte,6,$4.50,0%
+16/05/2024,Harbour,Bakery,Croissant,7,$3.25,0%
+16/05/2024,Old Town,Bakery,Croissant,4,$3.25,0%
+16/05/2024,Station,Bakery,Bagel,7,$2.75,0%
+16/05/2024,Station,Cold drinks,Iced Tea,4,$3.50,0%
+16/05/2024,Old Town,Hot drinks,Latte,8,$4.50,20%
+16/05/2024,Harbour,Cold drinks,Iced Tea,7,$3.50,10%
+16/05/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+16/05/2024,Old Town,Bakery,Croissant,2,$3.25,10%
+16/05/2024,Old Town,Cold drinks,Cold Brew,7,$5.00,10%
+16/05/2024,Harbour,Cold drinks,Cold Brew,6,$5.00,10%
+16/05/2024,Harbour,Hot drinks,Latte,5,$4.50,0%
+17/05/2024,Station,Bakery,Bagel,6,$2.75,10%
+17/05/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+17/05/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+17/05/2024,Harbour,Cold drinks,Cold Brew,4,$5.00,0%
+17/05/2024,Station,Bakery,Croissant,7,$3.25,0%
+17/05/2024,Harbour,Cold drinks,Iced Tea,6,$3.50,0%
+17/05/2024,Harbour,Bakery,Croissant,4,$3.25,0%
+17/05/2024,Harbour,Hot drinks,Latte,2,$4.50,0%
+17/05/2024,Old Town,Hot drinks,Latte,4,$4.50,0%
+17/05/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+17/05/2024,Station,Hot drinks,Latte,3,$4.50,0%
+17/05/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+17/05/2024,Old Town,Cold drinks,Iced Tea,8,$3.50,0%
+17/05/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+17/05/2024,Station,Bakery,Croissant,3,$3.25,20%
+17/05/2024,Harbour,Bakery,Croissant,7,$3.25,0%
+18/05/2024,Old Town,Bakery,Bagel,6,$2.75,10%
+18/05/2024,Station,Bakery,Bagel,8,$2.75,10%
+18/05/2024,Harbour,Bakery,Croissant,4,$3.25,20%
+18/05/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+18/05/2024,Old Town,Hot drinks,Latte,8,$4.50,0%
+18/05/2024,Old Town,Bakery,Bagel,8,$2.75,20%
+18/05/2024,Old Town,Bakery,Bagel,8,$2.75,0%
+18/05/2024,Station,Bakery,Croissant,1,$3.25,20%
+19/05/2024,Old Town,Bakery,Bagel,1,$2.75,0%
+19/05/2024,Old Town,Bakery,Croissant,1,$3.25,0%
+19/05/2024,Old Town,Bakery,Bagel,8,$2.75,10%
+19/05/2024,Old Town,Bakery,Bagel,4,$2.75,0%
+19/05/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+19/05/2024,Harbour,Bakery,Bagel,4,$2.75,20%
+19/05/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+20/05/2024,Harbour,Cold drinks,Cold Brew,8,$5.00,20%
+20/05/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+20/05/2024,Station,Hot drinks,Latte,3,$4.50,0%
+20/05/2024,Harbour,Hot drinks,Latte,1,$4.50,0%
+20/05/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+20/05/2024,Old Town,Hot drinks,Latte,5,$4.50,0%
+20/05/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,10%
+20/05/2024,Harbour,Cold drinks,Cold Brew,2,$5.00,0%
+20/05/2024,Harbour,Bakery,Croissant,5,$3.25,0%
+20/05/2024,Old Town,Cold drinks,Cold Brew,3,$5.00,0%
+20/05/2024,Old Town,Bakery,Bagel,6,$2.75,0%
+21/05/2024,Station,Hot drinks,Latte,3,$4.50,10%
+21/05/2024,Station,Bakery,Bagel,8,$2.75,0%
+21/05/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+21/05/2024,Old Town,Cold drinks,Cold Brew,2,$5.00,0%
+21/05/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+21/05/2024,Harbour,Cold drinks,Cold Brew,6,$5.00,0%
+22/05/2024,Station,Cold drinks,Iced Tea,8,$3.50,20%
+22/05/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+22/05/2024,Harbour,Hot drinks,Latte,3,$4.50,20%
+22/05/2024,Old Town,Hot drinks,Latte,6,$4.50,0%
+22/05/2024,Old Town,Bakery,Croissant,5,$3.25,0%
+22/05/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+22/05/2024,Station,Hot drinks,Latte,1,$4.50,0%
+22/05/2024,Harbour,Cold drinks,Iced Tea,7,$3.50,0%
+22/05/2024,Old Town,Cold drinks,Cold Brew,3,$5.00,0%
+22/05/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+23/05/2024,Station,Bakery,Bagel,8,$2.75,0%
+23/05/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+23/05/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+23/05/2024,Station,Bakery,Croissant,4,$3.25,0%
+23/05/2024,Station,Bakery,Bagel,7,$2.75,20%
+23/05/2024,Station,Cold drinks,Iced Tea,6,$3.50,0%
+23/05/2024,Station,Bakery,Croissant,6,$3.25,10%
+24/05/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+24/05/2024,Harbour,Bakery,Croissant,3,$3.25,10%
+24/05/2024,Old Town,Cold drinks,Cold Brew,3,$5.00,0%
+24/05/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+24/05/2024,Station,Bakery,Croissant,7,$3.25,0%
+24/05/2024,Harbour,Cold drinks,Iced Tea,3,$3.50,20%
+24/05/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+25/05/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+25/05/2024,Harbour,Cold drinks,Cold Brew,8,$5.00,0%
+25/05/2024,Old Town,Bakery,Bagel,1,$2.75,10%
+25/05/2024,Harbour,Cold drinks,Iced Tea,3,$3.50,0%
+25/05/2024,Station,Bakery,Bagel,1,$2.75,0%
+25/05/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+25/05/2024,Harbour,Bakery,Bagel,7,$2.75,10%
+25/05/2024,Station,Hot drinks,Latte,5,$4.50,0%
+25/05/2024,Station,Hot drinks,Latte,4,$4.50,0%
+26/05/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,0%
+26/05/2024,Station,Cold drinks,Cold Brew,2,$5.00,0%
+26/05/2024,Station,Bakery,Bagel,7,$2.75,0%
+26/05/2024,Old Town,Cold drinks,Cold Brew,5,$5.00,20%
+26/05/2024,Harbour,Hot drinks,Latte,1,$4.50,0%
+26/05/2024,Station,Hot drinks,Latte,3,$4.50,0%
+26/05/2024,Station,Cold drinks,Cold Brew,6,$5.00,10%
+26/05/2024,Harbour,Bakery,Croissant,5,$3.25,20%
+26/05/2024,Harbour,Hot drinks,Latte,6,$4.50,10%
+27/05/2024,Station,Bakery,Croissant,6,$3.25,0%
+27/05/2024,Old Town,Cold drinks,Cold Brew,1,$5.00,0%
+27/05/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,0%
+27/05/2024,Old Town,Bakery,Croissant,5,$3.25,0%
+27/05/2024,Harbour,Bakery,Bagel,1,$2.75,10%
+27/05/2024,Station,Cold drinks,Iced Tea,8,$3.50,20%
+28/05/2024,Harbour,Bakery,Croissant,5,$3.25,20%
+28/05/2024,Harbour,Cold drinks,Cold Brew,2,$5.00,0%
+28/05/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+28/05/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+28/05/2024,Station,Bakery,Croissant,4,$3.25,0%
+28/05/2024,Harbour,Bakery,Croissant,1,$3.25,0%
+28/05/2024,Old Town,Bakery,Bagel,7,$2.75,0%
+28/05/2024,Station,Cold drinks,Iced Tea,7,$3.50,0%
+28/05/2024,Harbour,Hot drinks,Latte,1,$4.50,0%
+29/05/2024,Harbour,Cold drinks,Iced Tea,3,$3.50,0%
+29/05/2024,Station,Cold drinks,Iced Tea,7,$3.50,10%
+29/05/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+29/05/2024,Station,Bakery,Croissant,5,$3.25,0%
+29/05/2024,Station,Cold drinks,Cold Brew,5,$5.00,0%
+29/05/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+30/05/2024,Old Town,Bakery,Croissant,6,$3.25,10%
+30/05/2024,Old Town,Hot drinks,Latte,7,$4.50,10%
+30/05/2024,Old Town,Cold drinks,Iced Tea,1,$3.50,0%
+30/05/2024,Harbour,Bakery,Croissant,7,$3.25,0%
+30/05/2024,Harbour,Hot drinks,Latte,4,$4.50,10%
+30/05/2024,Harbour,Bakery,Croissant,1,$3.25,0%
+30/05/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+30/05/2024,Harbour,Bakery,Bagel,6,$2.75,10%
+30/05/2024,Station,Bakery,Croissant,8,$3.25,0%
+30/05/2024,Station,Bakery,Bagel,2,$2.75,0%
+30/05/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,0%
+30/05/2024,Old Town,Cold drinks,Cold Brew,3,$5.00,0%
+31/05/2024,Old Town,Hot drinks,Latte,8,$4.50,10%
+31/05/2024,Harbour,Bakery,Croissant,3,$3.25,0%
+31/05/2024,Harbour,Cold drinks,Cold Brew,6,$5.00,0%
+31/05/2024,Station,Bakery,Bagel,5,$2.75,0%
+31/05/2024,Harbour,Cold drinks,Iced Tea,4,$3.50,10%
+31/05/2024,Old Town,Bakery,Bagel,6,$2.75,0%
+31/05/2024,Station,Hot drinks,Latte,2,$4.50,0%
+31/05/2024,Harbour,Hot drinks,Latte,8,$4.50,10%
+31/05/2024,Station,Cold drinks,Cold Brew,8,$5.00,0%
+31/05/2024,Harbour,Hot drinks,Latte,1,$4.50,20%
+01/06/2024,Old Town,Cold drinks,Iced Tea,4,$3.50,0%
+01/06/2024,Station,Bakery,Croissant,2,$3.25,10%
+01/06/2024,Station,Bakery,Croissant,4,$3.25,0%
+01/06/2024,Station,Cold drinks,Cold Brew,3,$5.00,10%
+01/06/2024,Old Town,Hot drinks,Latte,7,$4.50,10%
+01/06/2024,Station,Cold drinks,Iced Tea,7,$3.50,0%
+01/06/2024,Harbour,Bakery,Croissant,3,$3.25,0%
+01/06/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+02/06/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+02/06/2024,Harbour,Cold drinks,Cold Brew,5,$5.00,10%
+02/06/2024,Harbour,Hot drinks,Latte,8,$4.50,10%
+02/06/2024,Old Town,Cold drinks,Cold Brew,7,$5.00,20%
+02/06/2024,Station,Bakery,Bagel,1,$2.75,0%
+02/06/2024,Harbour,Cold drinks,Iced Tea,6,$3.50,0%
+02/06/2024,Station,Bakery,Bagel,7,$2.75,20%
+03/06/2024,Harbour,Bakery,Croissant,3,$3.25,0%
+03/06/2024,Harbour,Cold drinks,Iced Tea,6,$3.50,10%
+03/06/2024,Station,Hot drinks,Latte,1,$4.50,0%
+03/06/2024,Station,Cold drinks,Iced Tea,1,$3.50,0%
+03/06/2024,Old Town,Cold drinks,Cold Brew,4,$5.00,0%
+03/06/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+03/06/2024,Old Town,Hot drinks,Latte,8,$4.50,0%
+03/06/2024,Station,Hot drinks,Latte,7,$4.50,0%
+04/06/2024,Harbour,Bakery,Croissant,5,$3.25,10%
+04/06/2024,Station,Bakery,Croissant,5,$3.25,20%
+04/06/2024,Station,Bakery,Bagel,1,$2.75,0%
+04/06/2024,Old Town,Cold drinks,Iced Tea,2,$3.50,0%
+05/06/2024,Station,Cold drinks,Cold Brew,4,$5.00,0%
+05/06/2024,Harbour,Cold drinks,Cold Brew,4,$5.00,20%
+05/06/2024,Old Town,Cold drinks,Cold Brew,4,$5.00,0%
+05/06/2024,Old Town,Bakery,Croissant,5,$3.25,0%
+06/06/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+06/06/2024,Old Town,Cold drinks,Cold Brew,4,$5.00,0%
+06/06/2024,Old Town,Cold drinks,Cold Brew,5,$5.00,0%
+06/06/2024,Old Town,Bakery,Croissant,1,$3.25,0%
+06/06/2024,Harbour,Cold drinks,Cold Brew,8,$5.00,0%
+06/06/2024,Station,Cold drinks,Cold Brew,5,$5.00,10%
+07/06/2024,Station,Cold drinks,Cold Brew,3,$5.00,0%
+07/06/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+07/06/2024,Station,Cold drinks,Iced Tea,4,$3.50,0%
+07/06/2024,Old Town,Cold drinks,Iced Tea,3,$3.50,0%
+07/06/2024,Harbour,Hot drinks,Latte,5,$4.50,0%
+07/06/2024,Station,Cold drinks,Cold Brew,8,$5.00,0%
+08/06/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+08/06/2024,Old Town,Bakery,Croissant,2,$3.25,0%
+08/06/2024,Station,Cold drinks,Iced Tea,6,$3.50,20%
+08/06/2024,Old Town,Bakery,Bagel,7,$2.75,0%
+08/06/2024,Harbour,Cold drinks,Cold Brew,4,$5.00,10%
+08/06/2024,Station,Hot drinks,Latte,6,$4.50,0%
+08/06/2024,Old Town,Hot drinks,Latte,7,$4.50,0%
+09/06/2024,Station,Hot drinks,Latte,1,$4.50,0%
+09/06/2024,Harbour,Bakery,Croissant,4,$3.25,0%
+09/06/2024,Station,Bakery,Bagel,1,$2.75,0%
+09/06/2024,Station,Hot drinks,Latte,8,$4.50,10%
+09/06/2024,Harbour,Cold drinks,Iced Tea,5,$3.50,0%
+09/06/2024,Harbour,Hot drinks,Latte,3,$4.50,0%
+09/06/2024,Harbour,Bakery,Bagel,1,$2.75,10%
+09/06/2024,Harbour,Hot drinks,Latte,2,$4.50,0%
+09/06/2024,Harbour,Bakery,Croissant,3,$3.25,10%
+10/06/2024,Harbour,Hot drinks,Latte,7,$4.50,20%
+10/06/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+10/06/2024,Station,Bakery,Bagel,3,$2.75,0%
+10/06/2024,Harbour,Bakery,Croissant,3,$3.25,10%
+10/06/2024,Old Town,Cold drinks,Cold Brew,7,$5.00,0%
+10/06/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+11/06/2024,Harbour,Cold drinks,Cold Brew,5,$5.00,10%
+11/06/2024,Station,Bakery,Croissant,5,$3.25,0%
+11/06/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+11/06/2024,Old Town,Cold drinks,Iced Tea,7,$3.50,0%
+11/06/2024,Harbour,Bakery,Croissant,1,$3.25,0%
+11/06/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+11/06/2024,Station,Hot drinks,Latte,7,$4.50,10%
+11/06/2024,Harbour,Hot drinks,Latte,3,$4.50,0%
+11/06/2024,Old Town,Cold drinks,Iced Tea,1,$3.50,0%
+11/06/2024,Old Town,Hot drinks,Latte,4,$4.50,0%
+11/06/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+12/06/2024,Station,Bakery,Bagel,7,$2.75,0%
+12/06/2024,Old Town,Cold drinks,Cold Brew,8,$5.00,10%
+12/06/2024,Harbour,Cold drinks,Cold Brew,3,$5.00,20%
+12/06/2024,Station,Bakery,Croissant,3,$3.25,20%
+13/06/2024,Station,Cold drinks,Iced Tea,2,$3.50,10%
+13/06/2024,Old Town,Hot drinks,Latte,2,$4.50,0%
+13/06/2024,Station,Bakery,Croissant,3,$3.25,0%
+13/06/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+13/06/2024,Old Town,Hot drinks,Latte,6,$4.50,20%
+13/06/2024,Old Town,Bakery,Croissant,4,$3.25,0%
+13/06/2024,Station,Cold drinks,Iced Tea,4,$3.50,0%
+13/06/2024,Old Town,Bakery,Bagel,1,$2.75,0%
+13/06/2024,Old Town,Bakery,Bagel,4,$2.75,0%
+13/06/2024,Harbour,Bakery,Croissant,4,$3.25,0%
+13/06/2024,Old Town,Cold drinks,Cold Brew,7,$5.00,0%
+13/06/2024,Old Town,Cold drinks,Cold Brew,2,$5.00,0%
+14/06/2024,Station,Bakery,Croissant,7,$3.25,0%
+14/06/2024,Station,Hot drinks,Latte,4,$4.50,0%
+14/06/2024,Old Town,Cold drinks,Cold Brew,1,$5.00,0%
+14/06/2024,Station,Cold drinks,Iced Tea,6,$3.50,10%
+14/06/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+14/06/2024,Station,Bakery,Croissant,8,$3.25,20%
+14/06/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+14/06/2024,Station,Hot drinks,Latte,7,$4.50,10%
+15/06/2024,Harbour,Cold drinks,Cold Brew,2,$5.00,0%
+15/06/2024,Old Town,Cold drinks,Cold Brew,2,$5.00,0%
+15/06/2024,Station,Bakery,Croissant,6,$3.25,10%
+15/06/2024,Harbour,Cold drinks,Iced Tea,4,$3.50,0%
+15/06/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,0%
+15/06/2024,Old Town,Bakery,Croissant,4,$3.25,0%
+15/06/2024,Station,Bakery,Croissant,7,$3.25,0%
+16/06/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+16/06/2024,Station,Cold drinks,Iced Tea,8,$3.50,0%
+17/06/2024,Harbour,Hot drinks,Latte,1,$4.50,0%
+17/06/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+17/06/2024,Old Town,Hot drinks,Latte,5,$4.50,20%
+17/06/2024,Old Town,Hot drinks,Latte,3,$4.50,20%
+17/06/2024,Station,Bakery,Croissant,8,$3.25,0%
+17/06/2024,Station,Cold drinks,Iced Tea,2,$3.50,0%
+17/06/2024,Harbour,Bakery,Croissant,4,$3.25,0%
+18/06/2024,Old Town,Hot drinks,Latte,7,$4.50,0%
+18/06/2024,Old Town,Bakery,Croissant,3,$3.25,0%
+18/06/2024,Harbour,Cold drinks,Iced Tea,8,$3.50,10%
+18/06/2024,Station,Bakery,Bagel,5,$2.75,10%
+18/06/2024,Station,Bakery,Croissant,5,$3.25,0%
+19/06/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+19/06/2024,Station,Bakery,Croissant,2,$3.25,0%
+19/06/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+20/06/2024,Harbour,Hot drinks,Latte,1,$4.50,20%
+20/06/2024,Station,Bakery,Croissant,1,$3.25,20%
+20/06/2024,Harbour,Bakery,Croissant,1,$3.25,20%
+20/06/2024,Old Town,Cold drinks,Cold Brew,2,$5.00,10%
+20/06/2024,Old Town,Cold drinks,Cold Brew,6,$5.00,0%
+20/06/2024,Harbour,Bakery,Croissant,1,$3.25,0%
+20/06/2024,Station,Hot drinks,Latte,2,$4.50,10%
+21/06/2024,Old Town,Hot drinks,Latte,6,$4.50,0%
+21/06/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+21/06/2024,Harbour,Bakery,Croissant,3,$3.25,0%
+21/06/2024,Station,Cold drinks,Iced Tea,7,$3.50,0%
+21/06/2024,Station,Bakery,Croissant,8,$3.25,0%
+21/06/2024,Station,Cold drinks,Cold Brew,4,$5.00,0%
+22/06/2024,Old Town,Bakery,Croissant,8,$3.25,0%
+22/06/2024,Harbour,Cold drinks,Cold Brew,8,$5.00,0%
+22/06/2024,Harbour,Cold drinks,Iced Tea,8,$3.50,10%
+22/06/2024,Harbour,Hot drinks,Latte,2,$4.50,0%
+22/06/2024,Old Town,Cold drinks,Cold Brew,3,$5.00,0%
+22/06/2024,Harbour,Cold drinks,Cold Brew,6,$5.00,10%
+22/06/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+22/06/2024,Harbour,Cold drinks,Iced Tea,3,$3.50,0%
+22/06/2024,Harbour,Hot drinks,Latte,4,$4.50,0%
+22/06/2024,Old Town,Cold drinks,Cold Brew,8,$5.00,0%
+22/06/2024,Old Town,Bakery,Bagel,8,$2.75,0%
+23/06/2024,Old Town,Cold drinks,Iced Tea,3,$3.50,0%
+23/06/2024,Station,Cold drinks,Iced Tea,7,$3.50,0%
+23/06/2024,Station,Hot drinks,Latte,5,$4.50,0%
+23/06/2024,Old Town,Cold drinks,Cold Brew,1,$5.00,0%
+23/06/2024,Station,Bakery,Bagel,4,$2.75,0%
+23/06/2024,Harbour,Cold drinks,Iced Tea,6,$3.50,0%
+23/06/2024,Station,Hot drinks,Latte,6,$4.50,0%
+23/06/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+24/06/2024,Old Town,Bakery,Croissant,6,$3.25,0%
+24/06/2024,Station,Cold drinks,Cold Brew,8,$5.00,10%
+24/06/2024,Old Town,Hot drinks,Latte,4,$4.50,0%
+25/06/2024,Old Town,Bakery,Bagel,6,$2.75,0%
+25/06/2024,Station,Cold drinks,Cold Brew,5,$5.00,0%
+25/06/2024,Harbour,Bakery,Bagel,7,$2.75,0%
+25/06/2024,Station,Cold drinks,Cold Brew,8,$5.00,10%
+25/06/2024,Harbour,Cold drinks,Cold Brew,7,$5.00,0%
+25/06/2024,Harbour,Bakery,Croissant,8,$3.25,10%
+25/06/2024,Harbour,Hot drinks,Latte,3,$4.50,0%
+25/06/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+26/06/2024,Station,Bakery,Croissant,1,$3.25,20%
+26/06/2024,Harbour,Bakery,Bagel,3,$2.75,0%
+26/06/2024,Harbour,Bakery,Bagel,6,$2.75,10%
+26/06/2024,Old Town,Hot drinks,Latte,5,$4.50,0%
+26/06/2024,Old Town,Hot drinks,Latte,2,$4.50,0%
+26/06/2024,Station,Cold drinks,Cold Brew,6,$5.00,0%
+26/06/2024,Harbour,Bakery,Croissant,4,$3.25,10%
+26/06/2024,Harbour,Bakery,Bagel,7,$2.75,10%
+26/06/2024,Station,Bakery,Bagel,8,$2.75,0%
+26/06/2024,Harbour,Cold drinks,Cold Brew,2,$5.00,0%
+27/06/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+27/06/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+27/06/2024,Old Town,Hot drinks,Latte,5,$4.50,20%
+27/06/2024,Station,Cold drinks,Iced Tea,7,$3.50,0%
+27/06/2024,Old Town,Hot drinks,Latte,8,$4.50,0%
+28/06/2024,Old Town,Bakery,Croissant,7,$3.25,0%
+28/06/2024,Old Town,Bakery,Bagel,3,$2.75,10%
+28/06/2024,Old Town,Hot drinks,Latte,4,$4.50,0%
+28/06/2024,Old Town,Hot drinks,Latte,8,$4.50,10%
+28/06/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+28/06/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+29/06/2024,Harbour,Cold drinks,Iced Tea,2,$3.50,10%
+29/06/2024,Station,Cold drinks,Iced Tea,3,$3.50,0%
+29/06/2024,Old Town,Bakery,Bagel,7,$2.75,0%
+29/06/2024,Station,Cold drinks,Iced Tea,3,$3.50,0%
+29/06/2024,Harbour,Bakery,Bagel,7,$2.75,0%
+29/06/2024,Station,Bakery,Croissant,2,$3.25,0%
+29/06/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+30/06/2024,Station,Hot drinks,Latte,8,$4.50,10%
+30/06/2024,Old Town,Cold drinks,Iced Tea,3,$3.50,0%
+30/06/2024,Old Town,Bakery,Bagel,2,$2.75,0%
+30/06/2024,Station,Bakery,Croissant,3,$3.25,20%
+30/06/2024,Old Town,Cold drinks,Cold Brew,1,$5.00,10%
+30/06/2024,Old Town,Bakery,Bagel,7,$2.75,20%
+01/07/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+01/07/2024,Old Town,Hot drinks,Latte,1,$4.50,0%
+01/07/2024,Harbour,Hot drinks,Latte,5,$4.50,0%
+01/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+01/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+01/07/2024,Old Town,Hot drinks,Latte,6,$4.50,0%
+01/07/2024,Harbour,Hot drinks,Latte,6,$4.50,0%
+01/07/2024,Station,Hot drinks,Latte,1,$4.50,0%
+01/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+02/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,10%
+02/07/2024,Station,Cold drinks,Cold Brew,1,$5.00,0%
+02/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+02/07/2024,Old Town,Bakery,Croissant,4,$3.25,10%
+02/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+02/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,20%
+02/07/2024,Harbour,Bakery,Croissant,2,$3.25,0%
+02/07/2024,Station,Hot drinks,Latte,5,$4.50,0%
+02/07/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+02/07/2024,Station,Bakery,Bagel,6,$2.75,10%
+02/07/2024,Station,Cold drinks,Cold Brew,7,$5.00,0%
+02/07/2024,Old Town,Bakery,Bagel,6,$2.75,0%
+02/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+02/07/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+03/07/2024,Harbour,Bakery,Croissant,6,$3.25,0%
+03/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+03/07/2024,Station,Hot drinks,Latte,5,$4.50,0%
+03/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,20%
+03/07/2024,Station,Bakery,Croissant,2,$3.25,0%
+03/07/2024,Old Town,Cold drinks,Cold Brew,8,$5.00,0%
+03/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,10%
+03/07/2024,Harbour,Hot drinks,Latte,1,$4.50,0%
+03/07/2024,Old Town,Cold drinks,Iced Tea,8,$3.50,0%
+03/07/2024,Old Town,Hot drinks,Latte,5,$4.50,10%
+03/07/2024,Harbour,Bakery,Bagel,5,$2.75,20%
+03/07/2024,Station,Cold drinks,Iced Tea,1,$3.50,0%
+04/07/2024,Harbour,Bakery,Bagel,8,$2.75,20%
+04/07/2024,Harbour,Hot drinks,Latte,8,$4.50,0%
+04/07/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+04/07/2024,Old Town,Hot drinks,Latte,2,$4.50,0%
+04/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+04/07/2024,Harbour,Bakery,Bagel,4,$2.75,10%
+04/07/2024,Station,Bakery,Croissant,4,$3.25,0%
+05/07/2024,Old Town,Cold drinks,Iced Tea,5,$3.50,0%
+05/07/2024,Old Town,Bakery,Bagel,6,$2.75,10%
+05/07/2024,Old Town,Hot drinks,Latte,6,$4.50,0%
+05/07/2024,Old Town,Hot drinks,Latte,2,$4.50,10%
+05/07/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+05/07/2024,Old Town,Bakery,Bagel,4,$2.75,10%
+06/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,10%
+06/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+06/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+06/07/2024,Harbour,Bakery,Croissant,7,$3.25,0%
+06/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+06/07/2024,Old Town,Bakery,Bagel,3,$2.75,0%
+06/07/2024,Old Town,Cold drinks,Iced Tea,6,$3.50,10%
+07/07/2024,Harbour,Bakery,Croissant,7,$3.25,0%
+07/07/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+07/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+07/07/2024,Old Town,Cold drinks,Iced Tea,1,$3.50,0%
+07/07/2024,Old Town,Bakery,Bagel,4,$2.75,0%
+07/07/2024,Station,Cold drinks,Cold Brew,7,$5.00,20%
+07/07/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+07/07/2024,Station,Bakery,Croissant,2,$3.25,0%
+07/07/2024,Station,Hot drinks,Latte,4,$4.50,0%
+07/07/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+08/07/2024,Old Town,Cold drinks,Cold Brew,4,$5.00,0%
+08/07/2024,Station,Hot drinks,Latte,5,$4.50,0%
+08/07/2024,Old Town,Cold drinks,Cold Brew,5,$5.00,0%
+08/07/2024,Harbour,Hot drinks,Latte,5,$4.50,10%
+08/07/2024,Old Town,Cold drinks,Cold Brew,4,$5.00,10%
+09/07/2024,Station,Hot drinks,Latte,8,$4.50,0%
+09/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+09/07/2024,Old Town,Bakery,Bagel,6,$2.75,0%
+09/07/2024,Harbour,Bakery,Bagel,6,$2.75,0%
+09/07/2024,Station,Bakery,Bagel,4,$2.75,0%
+09/07/2024,Station,Cold drinks,Cold Brew,6,$5.00,0%
+09/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,20%
+09/07/2024,Old Town,Bakery,Croissant,4,$3.25,0%
+09/07/2024,Old Town,Bakery,Bagel,4,$2.75,10%
+09/07/2024,Harbour,Bakery,Bagel,5,$2.75,10%
+10/07/2024,Old Town,Cold drinks,Cold Brew,4,$5.00,10%
+10/07/2024,Old Town,Bakery,Croissant,7,$3.25,20%
+10/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+10/07/2024,Old Town,Cold drinks,Iced Tea,1,$3.50,20%
+10/07/2024,Station,Cold drinks,Iced Tea,4,$3.50,0%
+10/07/2024,Old Town,Cold drinks,Iced Tea,8,$3.50,0%
+10/07/2024,Old Town,Bakery,Bagel,3,$2.75,20%
+10/07/2024,Harbour,Bakery,Croissant,3,$3.25,0%
+10/07/2024,Harbour,Hot drinks,Latte,2,$4.50,0%
+10/07/2024,Station,Bakery,Croissant,8,$3.25,0%
+11/07/2024,Old Town,Cold drinks,Cold Brew,2,$5.00,0%
+11/07/2024,Station,Cold drinks,Cold Brew,4,$5.00,0%
+11/07/2024,Old Town,Cold drinks,Iced Tea,4,$3.50,0%
+11/07/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+11/07/2024,Old Town,Hot drinks,Latte,3,$4.50,20%
+11/07/2024,Old Town,Cold drinks,Iced Tea,7,$3.50,0%
+12/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,10%
+12/07/2024,Old Town,Bakery,Bagel,4,$2.75,0%
+12/07/2024,Old Town,Cold drinks,Iced Tea,7,$3.50,0%
+12/07/2024,Old Town,Bakery,Bagel,1,$2.75,10%
+12/07/2024,Harbour,Bakery,Bagel,3,$2.75,0%
+13/07/2024,Harbour,Hot drinks,Latte,8,$4.50,20%
+13/07/2024,Harbour,Bakery,Croissant,5,$3.25,0%
+13/07/2024,Harbour,Bakery,Croissant,2,$3.25,0%
+13/07/2024,Station,Bakery,Bagel,8,$2.75,0%
+13/07/2024,Old Town,Bakery,Bagel,8,$2.75,0%
+13/07/2024,Old Town,Bakery,Croissant,3,$3.25,0%
+13/07/2024,Harbour,Bakery,Bagel,2,$2.75,0%
+14/07/2024,Harbour,Bakery,Croissant,5,$3.25,10%
+14/07/2024,Old Town,Cold drinks,Cold Brew,5,$5.00,0%
+14/07/2024,Station,Bakery,Bagel,4,$2.75,0%
+14/07/2024,Old Town,Bakery,Croissant,6,$3.25,0%
+14/07/2024,Old Town,Bakery,Croissant,6,$3.25,0%
+14/07/2024,Harbour,Bakery,Bagel,7,$2.75,0%
+14/07/2024,Harbour,Bakery,Croissant,8,$3.25,0%
+14/07/2024,Old Town,Cold drinks,Cold Brew,7,$5.00,10%
+14/07/2024,Old Town,Cold drinks,Cold Brew,2,$5.00,0%
+14/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+15/07/2024,Harbour,Hot drinks,Latte,8,$4.50,10%
+15/07/2024,Old Town,Hot drinks,Latte,7,$4.50,0%
+15/07/2024,Harbour,Bakery,Croissant,6,$3.25,10%
+15/07/2024,Old Town,Bakery,Croissant,3,$3.25,10%
+15/07/2024,Harbour,Hot drinks,Latte,7,$4.50,0%
+15/07/2024,Station,Cold drinks,Cold Brew,1,$5.00,0%
+15/07/2024,Harbour,Bakery,Bagel,6,$2.75,10%
+16/07/2024,Old Town,Bakery,Bagel,4,$2.75,0%
+16/07/2024,Station,Cold drinks,Iced Tea,7,$3.50,0%
+16/07/2024,Old Town,Bakery,Bagel,6,$2.75,20%
+17/07/2024,Old Town,Cold drinks,Cold Brew,3,$5.00,0%
+17/07/2024,Harbour,Bakery,Bagel,7,$2.75,0%
+17/07/2024,Station,Bakery,Bagel,6,$2.75,10%
+17/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+17/07/2024,Station,Hot drinks,Latte,3,$4.50,0%
+17/07/2024,Station,Cold drinks,Cold Brew,4,$5.00,0%
+17/07/2024,Old Town,Cold drinks,Iced Tea,5,$3.50,0%
+17/07/2024,Station,Cold drinks,Cold Brew,3,$5.00,20%
+18/07/2024,Old Town,Hot drinks,Latte,6,$4.50,0%
+18/07/2024,Old Town,Hot drinks,Latte,5,$4.50,0%
+18/07/2024,Harbour,Bakery,Bagel,2,$2.75,20%
+18/07/2024,Station,Cold drinks,Cold Brew,6,$5.00,0%
+18/07/2024,Station,Cold drinks,Iced Tea,1,$3.50,0%
+18/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+18/07/2024,Harbour,Bakery,Bagel,7,$2.75,0%
+19/07/2024,Old Town,Hot drinks,Latte,1,$4.50,0%
+19/07/2024,Station,Cold drinks,Cold Brew,7,$5.00,10%
+19/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+19/07/2024,Station,Bakery,Bagel,6,$2.75,20%
+19/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+20/07/2024,Station,Bakery,Croissant,3,$3.25,20%
+20/07/2024,Station,Bakery,Bagel,1,$2.75,10%
+20/07/2024,Old Town,Bakery,Croissant,6,$3.25,0%
+20/07/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+20/07/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+20/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+21/07/2024,Old Town,Cold drinks,Iced Tea,6,$3.50,0%
+21/07/2024,Station,Cold drinks,Cold Brew,7,$5.00,10%
+21/07/2024,Station,Cold drinks,Iced Tea,5,$3.50,0%
+21/07/2024,Harbour,Hot drinks,Latte,2,$4.50,0%
+22/07/2024,Station,Bakery,Croissant,5,$3.25,0%
+22/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,20%
+22/07/2024,Station,Bakery,Bagel,4,$2.75,0%
+22/07/2024,Station,Bakery,Croissant,4,$3.25,0%
+22/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,20%
+22/07/2024,Station,Cold drinks,Iced Tea,7,$3.50,0%
+22/07/2024,Old Town,Bakery,Croissant,6,$3.25,10%
+22/07/2024,Old Town,Cold drinks,Iced Tea,1,$3.50,0%
+22/07/2024,Station,Cold drinks,Cold Brew,4,$5.00,10%
+22/07/2024,Old Town,Hot drinks,Latte,1,$4.50,10%
+22/07/2024,Old Town,Cold drinks,Iced Tea,6,$3.50,10%
+22/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+23/07/2024,Station,Bakery,Croissant,3,$3.25,0%
+23/07/2024,Station,Hot drinks,Latte,2,$4.50,0%
+23/07/2024,Harbour,Hot drinks,Latte,1,$4.50,20%
+23/07/2024,Station,Bakery,Croissant,2,$3.25,0%
+24/07/2024,Harbour,Bakery,Croissant,5,$3.25,0%
+24/07/2024,Harbour,Bakery,Croissant,6,$3.25,0%
+24/07/2024,Harbour,Hot drinks,Latte,5,$4.50,20%
+24/07/2024,Old Town,Bakery,Croissant,2,$3.25,0%
+24/07/2024,Harbour,Bakery,Bagel,8,$2.75,0%
+24/07/2024,Harbour,Bakery,Croissant,6,$3.25,0%
+24/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,10%
+24/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+24/07/2024,Station,Cold drinks,Iced Tea,1,$3.50,0%
+24/07/2024,Harbour,Hot drinks,Latte,1,$4.50,10%
+25/07/2024,Old Town,Bakery,Croissant,7,$3.25,0%
+25/07/2024,Old Town,Cold drinks,Iced Tea,3,$3.50,10%
+25/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+25/07/2024,Harbour,Bakery,Bagel,5,$2.75,0%
+25/07/2024,Station,Bakery,Croissant,6,$3.25,0%
+25/07/2024,Station,Bakery,Bagel,4,$2.75,0%
+25/07/2024,Station,Hot drinks,Latte,4,$4.50,0%
+25/07/2024,Harbour,Bakery,Bagel,4,$2.75,0%
+26/07/2024,Station,Cold drinks,Iced Tea,3,$3.50,0%
+26/07/2024,Old Town,Cold drinks,Iced Tea,4,$3.50,10%
+26/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+26/07/2024,Old Town,Hot drinks,Latte,3,$4.50,0%
+26/07/2024,Station,Bakery,Bagel,5,$2.75,0%
+26/07/2024,Station,Bakery,Croissant,6,$3.25,0%
+27/07/2024,Harbour,Hot drinks,Latte,6,$4.50,0%
+27/07/2024,Harbour,Bakery,Bagel,1,$2.75,0%
+27/07/2024,Station,Cold drinks,Iced Tea,6,$3.50,0%
+27/07/2024,Station,Hot drinks,Latte,3,$4.50,0%
+27/07/2024,Old Town,Bakery,Croissant,6,$3.25,20%
+28/07/2024,Harbour,Hot drinks,Latte,8,$4.50,10%
+28/07/2024,Old Town,Cold drinks,Iced Tea,4,$3.50,0%
+28/07/2024,Old Town,Bakery,Croissant,1,$3.25,20%
+28/07/2024,Old Town,Hot drinks,Latte,6,$4.50,0%
+28/07/2024,Harbour,Bakery,Croissant,3,$3.25,0%
+28/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,20%
+28/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+28/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+29/07/2024,Harbour,Hot drinks,Latte,1,$4.50,0%
+29/07/2024,Station,Hot drinks,Latte,4,$4.50,10%
+29/07/2024,Harbour,Cold drinks,Cold Brew,1,$5.00,0%
+29/07/2024,Old Town,Bakery,Bagel,5,$2.75,0%
+29/07/2024,Station,Cold drinks,Iced Tea,6,$3.50,0%
+29/07/2024,Harbour,Hot drinks,Latte,1,$4.50,0%
+29/07/2024,Old Town,Bakery,Croissant,1,$3.25,0%
+30/07/2024,Harbour,Cold drinks,Iced Tea,1,$3.50,0%
+30/07/2024,Old Town,Bakery,Bagel,7,$2.75,0%
+30/07/2024,Old Town,Bakery,Croissant,2,$3.25,0%
+30/07/2024,Old Town,Bakery,Bagel,1,$2.75,0%
+31/07/2024,Old Town,Bakery,Croissant,4,$3.25,10%
+31/07/2024,Station,Hot drinks,Latte,3,$4.50,0%
+31/07/2024,Station,Cold drinks,Iced Tea,1,$3.50,10%
+31/07/2024,Old Town,Cold drinks,Iced Tea,8,$3.50,0%
+31/07/2024,Old Town,Bakery,Bagel,6,$2.75,0%

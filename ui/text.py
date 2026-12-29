@@ -1,0 +1,221 @@
+"""Every sentence of the interface in English, Tamil and Thanglish."""
+
+from config.settings import APP_NAME
+
+ORDER = ("en", "ta", "tl")
+
+# key: (English, Tamil, Thanglish)
+TEXT: dict[str, tuple[str, str, str]] = {
+    # Header
+    "tagline": ("Your Data. Your Language. Smarter Decisions.",
+                "உங்கள் தரவு. உங்கள் மொழி. சிறந்த முடிவுகள்.",
+                "Unga data. Unga mozhi. Smart-aana mudivugal."),
+    "language": ("Language", "மொழி", "Mozhi"),
+    # Welcome
+    "welcome": ("Ask your sales anything", "விற்பனை பற்றி எதையும் கேளுங்கள்", "Unga sales pathi edhuvum kelunga"),
+    "intro": ("Add your sales file and ask in your own words. {app} does the maths, checks it and shows you the answer "
+              "with charts. No formulas needed.",
+              "விற்பனைக் கோப்பைச் சேர்த்து, உங்கள் சொந்த வார்த்தைகளில் கேளுங்கள். {app} கணக்கிட்டு, சரிபார்த்து, "
+              "விளக்கப்படங்களுடன் பதில் தரும். சூத்திரங்கள் தேவையில்லை.",
+              "Unga sales file-a add panni, unga style-la kelunga. {app} calculate panni, check panni, charts-oda "
+              "answer kudukkum. Formula edhuvum venaam."),
+    "demo": ("Example from the sample data", "மாதிரித் தரவிலிருந்து ஓர் எடுத்துக்காட்டு", "Sample data-la irundhu oru example"),
+    "demo_question": ("Which category fell most in September?", "செப்டம்பரில் எந்த வகை அதிகம் குறைந்தது?",
+                      "September-la endha category adhigama koranjudhu?"),
+    "demo_answer": ("Electronics, down 29.2%", "Electronics, 29.2% குறைவு", "Electronics, 29.2% koranjirukku"),
+    "demo_august": ("August", "ஆகஸ்ட்", "August"),
+    "demo_september": ("September", "செப்டம்பர்", "September"),
+    # Guide
+    "guide": ("Your four steps", "உங்கள் நான்கு படிகள்", "Unga naalu steps"),
+    "step1": ("Add your sales file", "விற்பனைக் கோப்பைச் சேருங்கள்", "Sales file-a add pannunga"),
+    "step1_more": ("Excel or CSV", "Excel அல்லது CSV", "Excel illa CSV"),
+    "step2": ("See your numbers", "உங்கள் எண்களைப் பாருங்கள்", "Unga numbers-a paarunga"),
+    "step2_more": ("Totals and charts, straight away", "மொத்தங்களும் விளக்கப்படங்களும் உடனே", "Totals, charts udane varum"),
+    "step3": ("Ask a question", "கேள்வி கேளுங்கள்", "Kelvi kelunga"),
+    "step3_more": ("Type it or say it", "எழுதலாம் அல்லது பேசலாம்", "Type pannalaam, pesalaam"),
+    "step4": ("Approve and download", "ஏற்று, பதிவிறக்குங்கள்", "Approve panni download pannunga"),
+    "step4_more": ("PDF report and charts", "PDF அறிக்கை, விளக்கப்படங்கள்", "PDF report, charts"),
+    "you_are_here": ("You are here", "இப்போது இங்கே", "Ippo inga irukeenga"),
+    "step_done": ("Done", "முடிந்தது", "Mudinjudhu"),
+    "privacy": ("Model: {model}. Column details, sample values and calculated totals are sent to the model; the full "
+                "file stays on this computer.",
+                "மாடல்: {model}. நெடுவரிசை விவரங்கள், மாதிரி மதிப்புகள், கணக்கிட்ட மொத்தங்கள் மட்டுமே மாடலுக்கு "
+                "அனுப்பப்படும்; முழு கோப்பும் இந்தக் கணினியிலேயே இருக்கும்.",
+                "Model: {model}. Column details, sample values, calculate panna totals mattum model-ku pogum; full file "
+                "indha computer-laye irukkum."),
+    # Upload
+    "upload_label": ("Drag your Excel or CSV file here, or browse",
+                     "Excel அல்லது CSV கோப்பை இங்கே இழுத்து விடுங்கள் அல்லது தேர்ந்தெடுங்கள்",
+                     "Excel illa CSV file-a inga drag pannunga, illa select pannunga"),
+    "upload_formats": ("Supported formats: CSV and Excel (.xlsx), up to 50 MB.",
+                       "ஆதரிக்கப்படும் வடிவங்கள்: CSV, Excel (.xlsx), 50 MB வரை.",
+                       "Support aagura formats: CSV, Excel (.xlsx), 50 MB varaikkum."),
+    "sheet": ("Sheet to analyse", "ஆராய வேண்டிய தாள்", "Endha sheet-a analyse pannanum"),
+    "sheet_help": ("Changing the sheet starts a new conversation.", "தாளை மாற்றினால் புதிய உரையாடல் தொடங்கும்.",
+                   "Sheet maathina pudhu chat start aagum."),
+    "all_sheets": ("All {count} sheets with the same columns", "ஒரே நெடுவரிசைகள் கொண்ட {count} தாள்களும்",
+                   "Ore columns irukkura {count} sheets-um"),
+    "no_file": ("No file yet? Try {app} with made-up sales of an electronics and fashion shop.",
+                "கோப்பு இல்லையா? ஒரு கற்பனைக் கடையின் மாதிரி விற்பனைத் தரவுடன் முயன்று பாருங்கள்.",
+                "File illaya? Oru karpanai kadai-oda sample sales data vechu try pannunga."),
+    "use_sample": ("Use the sample data", "மாதிரித் தரவைப் பயன்படுத்து", "Sample data use pannu"),
+    "bad_file": ("Unable to process this file. Please upload a supported dataset format.",
+                 "இந்தக் கோப்பைப் படிக்க முடியவில்லை. ஆதரிக்கப்படும் வடிவத்தில் பதிவேற்றுங்கள்.",
+                 "Indha file-a padikka mudiyala. Support aagura format-la upload pannunga."),
+    "ready": ("Ready", "தயார்", "Ready"),
+    "file_line": ("{rows} rows, {columns} columns, {size}", "{rows} வரிசைகள், {columns} நெடுவரிசைகள், {size}",
+                  "{rows} rows, {columns} columns, {size}"),
+    # Dataset
+    "file_details": ("Check your file: rows, columns and missing values", "உங்கள் கோப்பைச் சரிபார்க்க: வரிசைகள், நெடுவரிசைகள், விடுபட்டவை",
+                     "Unga file-a check pannunga: rows, columns, missing values"),
+    "tab_preview": ("Preview", "முன்னோட்டம்", "Preview"),
+    "tab_columns": ("Detected columns", "கண்டறிந்த நெடுவரிசைகள்", "Kandupidicha columns"),
+    "tab_quality": ("Find missing information", "விடுபட்ட தகவல்கள்", "Missing information"),
+    "col_name": ("Name in your file", "உங்கள் கோப்பில் உள்ள பெயர்", "Unga file-la irukkura per"),
+    "col_used": ("Used as", "பயன்படுத்தும் பெயர்", "Use aagura per"),
+    "col_type": ("Type", "வகை", "Type"),
+    "col_missing": ("Missing", "விடுபட்டவை", "Missing"),
+    "no_problems": ("No problems found.", "எந்தச் சிக்கலும் இல்லை.", "Endha problem-um illa."),
+    # Dashboard
+    "dashboard": ("Your numbers at a glance", "ஒரே பார்வையில் உங்கள் தரவு", "Ore paarvai-la unga data"),
+    "tile_total": ("Total sales", "மொத்த விற்பனை", "Total sales"),
+    "tile_records": ("Total records", "மொத்த பதிவுகள்", "Total records"),
+    "tile_category": ("Best category", "சிறந்த வகை", "Top category"),
+    "tile_region": ("Best region", "சிறந்த பகுதி", "Top region"),
+    "tile_month": ("Best month", "சிறந்த மாதம்", "Best month"),
+    "from_records": ("from {count} records", "{count} பதிவுகளிலிருந்து", "{count} records-la irundhu"),
+    "share_of_sales": ("{share} of sales", "விற்பனையில் {share}", "Sales-la {share}"),
+    "to_check": ("{count} to check in your file", "கோப்பில் சரிபார்க்க: {count}", "File-la {count} check pannanum"),
+    "change_file": ("Use a different file", "வேறு கோப்பைப் பயன்படுத்துங்கள்", "Vera file use pannunga"),
+    "chart_trend": ("Revenue by month", "மாத வாரியாக வருவாய்", "Maasa vaariya revenue"),
+    "chart_category": ("Revenue by category", "வகை வாரியாக வருவாய்", "Category vaariya revenue"),
+    "chart_region": ("Revenue by region", "பகுதி வாரியாக வருவாய்", "Region vaariya revenue"),
+    "chart_product": ("Top products by revenue", "அதிக வருவாய் தரும் பொருட்கள்", "Top products, revenue vaariya"),
+    "revenue": ("Revenue", "வருவாய்", "Revenue"),
+    "no_charts": ("Charts need a price and a quantity column, or a ready-made revenue column.",
+                  "விளக்கப்படங்களுக்கு விலை மற்றும் எண்ணிக்கை நெடுவரிசைகள், அல்லது வருவாய் நெடுவரிசை தேவை.",
+                  "Charts-ku price, quantity columns venum, illa revenue column venum."),
+    # Chat
+    "ask": ("Ask a question", "கேள்வி கேளுங்கள்", "Kelvi kelunga"),
+    "ask_empty": ("Pick a question to start, or write your own below.",
+                  "ஒரு கேள்வியைத் தேர்ந்தெடுங்கள் அல்லது கீழே உங்கள் கேள்வியை எழுதுங்கள்.",
+                  "Oru kelvi select pannunga, illa keezha unga kelvi-ya type pannunga."),
+    "q_summary": ("Give me a summary of this dataset.", "இந்தத் தரவின் சுருக்கத்தைக் கொடுங்கள்.",
+                  "Indha dataset-oda summary kudunga."),
+    "q_top": ("Show the top-performing categories.", "சிறப்பாக விற்கும் வகைகளைக் காட்டுங்கள்.",
+              "Top-la irukkura categories kaattunga."),
+    "q_unusual": ("Find unusual patterns in the data.", "தரவில் வழக்கத்திற்கு மாறானவற்றைக் கண்டறியுங்கள்.",
+                  "Data-la unusual-ah irukkuradha kandupidinga."),
+    "q_drop": ("Which category had the biggest revenue drop in September vs August, and which region caused most of it?",
+               "ஆகஸ்ட்டை விட செப்டம்பரில் எந்த வகையின் வருவாய் அதிகம் குறைந்தது, அதற்கு எந்தப் பகுதி முக்கியக் காரணம்?",
+               "August-a vida September-la endha category revenue adhigama koranjudhu, adhukku endha region main reason?"),
+    "chat_ready": ("Ask in English, Tamil or Thanglish",
+                   "உங்கள் தரவைப் பற்றிக் கேளுங்கள்", "Unga data pathi kelunga"),
+    "chat_pending": ("Approve or reject the answer above to continue",
+                     "தொடர, மேலே உள்ள பதிலை ஏற்கவும் அல்லது நிராகரிக்கவும்",
+                     "Continue panna, mela irukkura answer-a approve illa reject pannunga"),
+    "clear_chat": ("Clear chat", "உரையாடலை அழி", "Chat-a clear pannu"),
+    "clear_chat_help": ("Removes the questions and answers. Your file stays loaded.",
+                        "கேள்விகளும் பதில்களும் நீக்கப்படும். உங்கள் கோப்பு அப்படியே இருக்கும்.",
+                        "Kelvi, answers ellam poidum. Unga file apdiye irukkum."),
+    "chat_cleared": ("Chat cleared", "உரையாடல் அழிக்கப்பட்டது", "Chat clear aachu"),
+    "understood": ("Understood as: {question}", "புரிந்துகொண்டது: {question}", "Purinjukittadhu: {question}"),
+    "working": ("Working on your question", "உங்கள் கேள்விக்கான பதில் தயாராகிறது", "Unga kelvi-ku answer ready aagudhu"),
+    "interrupted": ("This analysis was interrupted before it finished.", "இந்த ஆய்வு முடிவதற்கு முன் நின்றுவிட்டது.",
+                    "Indha analysis mudiyaradhukku munnadi ninnudichu."),
+    "failed": ("{app} could not reach a working result this time, so it is not showing an answer. Try rephrasing "
+               "the question or asking for one thing at a time.",
+               "இந்த முறை சரியான முடிவு கிடைக்கவில்லை, அதனால் பதில் காட்டப்படவில்லை. கேள்வியை மாற்றி அல்லது "
+               "ஒவ்வொன்றாகக் கேட்டுப் பாருங்கள்.",
+               "Indha thadava sariyaana result varala, adhanaala answer kaattala. Kelvi-ya maathi, illa onnu onna "
+               "kettu paarunga."),
+    "try_again": ("Try again", "மீண்டும் முயற்சி செய்", "Marubadi try pannu"),
+    # Stages
+    "progress": ("Analysis progress", "ஆய்வின் நிலை", "Analysis nilai"),
+    "stage_understand": ("Understanding the question", "கேள்வியைப் புரிந்துகொள்ளுதல்", "Kelvi-ya purinjukkuradhu"),
+    "stage_inspect": ("Inspecting the dataset", "தரவை ஆராய்தல்", "Dataset-a paakkuradhu"),
+    "stage_generate": ("Generating the analysis", "ஆய்வை உருவாக்குதல்", "Analysis ready pannuradhu"),
+    "stage_validate": ("Validating the result", "முடிவைச் சரிபார்த்தல்", "Result-a check pannuradhu"),
+    "stage_correct": ("Correcting errors", "பிழைகளைத் திருத்துதல்", "Thappugala fix pannuradhu"),
+    "stage_present": ("Presenting insights", "பதிலை வழங்குதல்", "Answer kudukkuradhu"),
+    "state_waiting": ("Waiting", "காத்திருக்கிறது", "Waiting"),
+    "state_active": ("In progress", "நடக்கிறது", "Nadakkudhu"),
+    "state_done": ("Done", "முடிந்தது", "Mudinjudhu"),
+    "state_problem": ("Problem found", "சிக்கல் உள்ளது", "Problem irukku"),
+    "state_skipped": ("Not needed", "தேவையில்லை", "Thevai illa"),
+    "state_corrected": ("Corrections: {count}", "திருத்தங்கள்: {count}", "Corrections: {count}"),
+    # Answer
+    "answer": ("Answer", "பதில்", "Answer"),
+    "details": ("Where it came from", "இது எப்படிக் கிடைத்தது", "Idhu eppadi vandhudhu"),
+    "original": ("Checked answer in English", "சரிபார்த்த ஆங்கிலப் பதில்", "Check panna English answer"),
+    "not_translated": ("A reliable translation was not possible, so the checked answer is shown in English.",
+                       "நம்பகமான மொழிபெயர்ப்பு கிடைக்கவில்லை, அதனால் சரிபார்த்த பதில் ஆங்கிலத்தில் காட்டப்படுகிறது.",
+                       "Nambagamaana translation varala, adhanaala check panna answer English-la irukku."),
+    "checked": ("Result checked", "முடிவு சரிபார்க்கப்பட்டது", "Result check aachu"),
+    "unchecked": ("Not fully checked", "முழுமையாகச் சரிபார்க்கப்படவில்லை", "Full-ah check aagala"),
+    "unchecked_more": ("{app} reached its limit before the check passed. This is the last result that ran without "
+                       "errors. Look at it carefully before you use it.",
+                       "சரிபார்ப்பு முடிவதற்கு முன் வரம்பை எட்டிவிட்டது. பிழையின்றி இயங்கிய கடைசி முடிவு இது. "
+                       "பயன்படுத்தும் முன் கவனமாகப் பாருங்கள்.",
+                       "Check mudiyaradhukku munnadi limit vandhudichu. Error illaama odina kadaisi result idhu. "
+                       "Use pannuradhukku munnadi nalla paarunga."),
+    "awaiting_human": ("Waiting for your approval", "உங்கள் ஒப்புதலுக்காகக் காத்திருக்கிறது", "Unga approval-ku waiting"),
+    "approved": ("Approved by you", "நீங்கள் ஏற்றுக்கொண்டீர்கள்", "Neenga approve panniteenga"),
+    "rejected": ("Rejected by you", "நீங்கள் நிராகரித்தீர்கள்", "Neenga reject panniteenga"),
+    "downloads": ("Download your report", "அறிக்கையைப் பதிவிறக்குங்கள்", "Report-a download pannunga"),
+    "more_files": ("Charts and calculation files", "விளக்கப்படங்கள், கணக்கீட்டுக் கோப்புகள்", "Charts, calculation files"),
+    "downloads_more": ("Every figure was calculated by analysis.py from your file. Run it next to sales_data.csv to get "
+                       "the same result.",
+                       "எல்லா எண்களும் உங்கள் கோப்பிலிருந்து analysis.py கணக்கிட்டவை. sales_data.csv அருகில் வைத்து "
+                       "இயக்கினால் அதே முடிவு கிடைக்கும்.",
+                       "Ella numbers-um unga file-la irundhu analysis.py calculate pannadhu. sales_data.csv pakkathula "
+                       "vechu run panna adhe result varum."),
+    "accept": ("Is this answer right for you?", "இந்தப் பதில் சரியாக உள்ளதா?", "Indha answer ok-va?"),
+    "comment": ("Comment (optional)", "கருத்து (விருப்பம்)", "Comment (optional)"),
+    "comment_hint": ("For example: only include the South region", "உதாரணம்: South பகுதியை மட்டும் சேர்க்கவும்",
+                     "Example: South region mattum edunga"),
+    "approve": ("Approve answer", "பதிலை ஏற்கிறேன்", "Answer-a approve pannu"),
+    "reject": ("Reject", "நிராகரி", "Reject pannu"),
+    "again_comment": ("Analyse again with my comment", "என் கருத்துடன் மீண்டும் ஆராய்", "En comment-oda marubadi analyse pannu"),
+    "again": ("Analyse again", "மீண்டும் ஆராய்", "Marubadi analyse pannu"),
+    "next": ("Suggested next question", "அடுத்து கேட்கக்கூடிய கேள்வி", "Adutha kelvi"),
+    "technical": ("How {app} worked it out ({count} messages)", "{app} இதை எப்படிக் கண்டறிந்தது ({count} செய்திகள்)",
+                  "{app} idha eppadi kandupidichudhu ({count} messages)"),
+    # Voice
+    "mic_start": ("Speak your question", "உங்கள் கேள்வியைப் பேசுங்கள்", "Unga kelvi-ya pesunga"),
+    "mic_stop": ("Stop listening", "கேட்பதை நிறுத்து", "Kekkuradha niruthu"),
+    "mic_listening": ("Listening. Speak now.", "கேட்கிறேன். இப்போது பேசுங்கள்.", "Kekkuren. Ippo pesunga."),
+    "mic_unsupported": ("This browser cannot turn speech into text here. Use Chrome or Edge, or type your question.",
+                        "இந்த உலாவியில் பேச்சை எழுத்தாக மாற்ற முடியாது. Chrome அல்லது Edge பயன்படுத்துங்கள், அல்லது "
+                        "கேள்வியை எழுதுங்கள்.",
+                        "Indha browser-la voice typing varaadhu. Chrome illa Edge use pannunga, illa type pannunga."),
+    "mic_blocked": ("The microphone is not available. Allow it in the browser's address bar, or type your question.",
+                    "மைக்ரோஃபோன் கிடைக்கவில்லை. உலாவியின் முகவரிப் பட்டியில் அனுமதி கொடுங்கள், அல்லது கேள்வியை எழுதுங்கள்.",
+                    "Microphone kedaikala. Browser address bar-la allow pannunga, illa type pannunga."),
+    "mic_silent": ("Nothing was heard. Press the microphone and try again.",
+                   "எதுவும் கேட்கவில்லை. மைக்ரோஃபோனை அழுத்தி மீண்டும் பேசுங்கள்.",
+                   "Onnum kekkala. Mic-a azhuthi marubadi pesunga."),
+    "mic_offline": ("The browser's speech service could not be reached. Check your connection, or type your question.",
+                    "உலாவியின் பேச்சுச் சேவையை அணுக முடியவில்லை. இணைய இணைப்பைச் சரிபாருங்கள், அல்லது கேள்வியை எழுதுங்கள்.",
+                    "Browser speech service connect aagala. Internet check pannunga, illa type pannunga."),
+    "mic_failed": ("Voice input stopped. Try again, or type your question.",
+                   "குரல் உள்ளீடு நின்றுவிட்டது. மீண்டும் முயலுங்கள், அல்லது கேள்வியை எழுதுங்கள்.",
+                   "Voice input ninnudichu. Marubadi try pannunga, illa type pannunga."),
+    "mic_check": ("Check the text below, then send it.", "கீழே உள்ள எழுத்தைச் சரிபார்த்து அனுப்புங்கள்.",
+                  "Keezha irukkura text-a check panni send pannunga."),
+    "speak_start": ("Listen", "ஒலியாகக் கேட்க", "Voice-la kelunga"),
+    "speak_stop": ("Stop", "நிறுத்து", "Niruthu"),
+    "speak_missing": ("No voice for this language is installed. Microsoft Edge includes Tamil voices, or add one in "
+                      "Windows Settings > Time & language > Speech.",
+                      "இந்த மொழிக்கான குரல் நிறுவப்படவில்லை. Microsoft Edge-ல் தமிழ்க் குரல்கள் உள்ளன, அல்லது Windows "
+                      "Settings > Time & language > Speech-ல் சேருங்கள்.",
+                      "Indha language-ku voice install aagala. Microsoft Edge-la Tamil voices irukku, illa Windows "
+                      "Settings > Time & language > Speech-la add pannunga."),
+    "speak_unsupported": ("This browser cannot read text aloud.", "இந்த உலாவியால் வாசிக்க முடியாது.",
+                          "Indha browser-aala padikka mudiyaadhu."),
+}
+
+
+def t(key: str, language: str, **values) -> str:
+    text = TEXT[key][ORDER.index(language)].replace("{app}", APP_NAME)
+    return text.format(**values) if values else text
